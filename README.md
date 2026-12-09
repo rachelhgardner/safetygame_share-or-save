@@ -1,30 +1,28 @@
-# SafetyGame_Share or Save?
+# Safe to Send
 
-whimsical game ### 1. Support Ticket or Too Personal?
-**Core mechanic:**  
-Show users short snippets of fake support messages and ask: **“Safe to send” or “Oversharing?”**  
-Example: “My vault email is alex92@...” / “Here are the last 4 digits of my card...” / “The app crashes when I log in on iPhone.”
+**▶ Play the game: https://safe-to-send-showdown.lovable.app
+**
 
-**Why it would be fun or satisfying:**  
-Fast binary choices feel quiz-like and smart. People get a quick dopamine hit from realizing how often normal help messages contain sensitive details.
+When people contact customer support, they often include more personal information
+than the request requires. Share or Save? helps players recognize what is safe to
+include in a support message and what should stay private.
 
-This project was built with [Lovable](https://lovable.dev).
+<img width="540" height="478" alt="image" src="https://github.com/user-attachments/assets/0240b78f-f659-4fb8-b500-355d0d15aea2" />
 
-## Build with Lovable
+## How it works
+Players read short example support messages and decide whether each one is
+**safe to send** or **oversharing**. Messages range from routine requests, such as
+reporting that an app crashes on login, to ones that reveal sensitive details like
+account email addresses or partial card numbers.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/b0708647-4a3a-42e4-a4b3-5dba92c4e0e8).
+## Why I built it
+Most people do not think of a help request as a security risk. Quick, binary
+choices keep the game moving, and each round shows players how often ordinary
+messages contain information that scammers or data breaches could exploit.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+## Part of a larger series
+While at the National Cybersecurity Center, I created the Daily Challenges series:
+more than 80 games released each weekday over four months, each focused on a single,
+practical security skill. 
 
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+**Built with:** React, TypeScript, Tailwind CSS · prototyped with Lovable
